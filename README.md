@@ -2,7 +2,11 @@
 
 # ⚡ Ray Hsieh (Ray-ya)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=IT+Software+Engineer+%26+System+Architect;NCU+Information+Management+Graduate;Full-Stack+%7C+Cloud+Native+%7C+AI+Workflows;Turning+Complex+Problems+into+Elegant+Code" alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=IT+Software+Engineer+%26+System+Architect;NCU+Information+Management+Graduate;Full-Stack+%7C+Cloud+Native+%7C+AI+Workflows;Turning+Complex+Problems+into+Elegant+Code" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;pause=1000&amp;color=0369A1&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=IT+Software+Engineer+%26+System+Architect;NCU+Information+Management+Graduate;Full-Stack+%7C+Cloud+Native+%7C+AI+Workflows;Turning+Complex+Problems+into+Elegant+Code" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=24&amp;pause=1000&amp;color=0369A1&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=IT+Software+Engineer+%26+System+Architect;NCU+Information+Management+Graduate;Full-Stack+%7C+Cloud+Native+%7C+AI+Workflows;Turning+Complex+Problems+into+Elegant+Code" alt="Typing SVG" />
+</picture>
 
 <p align="center">
   <a href="mailto:globalize931@gmail.com"><img src="https://img.shields.io/badge/Email-globalize931%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
@@ -83,13 +87,29 @@ const engineer = {
 ### 📊 GitHub Activity & Profile Summary
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ray-ya&theme=tokyonight" alt="Ray's GitHub Profile Details" />
-  <img src="https://streak-stats.demolab.com/?user=Ray-ya&theme=tokyonight" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ray-ya&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ray-ya&amp;theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ray-ya&amp;theme=github" alt="Ray's GitHub Profile Details" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Ray-ya&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Ray-ya&amp;theme=github-light&amp;border=E4E2E2" />
+    <img src="https://streak-stats.demolab.com/?user=Ray-ya&amp;theme=github-light&amp;border=E4E2E2" alt="GitHub Streak" />
+  </picture>
 </div>
 
 <div align="center" style="margin-top: 12px;">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ray-ya&theme=tokyonight" alt="Ray's GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ray-ya&theme=tokyonight" alt="Repos Per Language" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ray-ya&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ray-ya&amp;theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ray-ya&amp;theme=github" alt="Ray's GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ray-ya&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ray-ya&amp;theme=github" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ray-ya&amp;theme=github" alt="Repos Per Language" />
+  </picture>
 </div>
 
 ---
@@ -97,7 +117,11 @@ const engineer = {
 ### 🐍 Contribution Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Ray-ya/Ray-ya/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ray-ya/Ray-ya/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ray-ya/Ray-ya/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Ray-ya/Ray-ya/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+  </picture>
 </div>
 
 ---
